@@ -615,6 +615,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::interfaceHandler
   pixelPainter: {fileID: 1505791071}
+  statePainter: {fileID: 1505791073}
 --- !u!1 &1899885034
 GameObject:
   m_ObjectHideFlags: 0
