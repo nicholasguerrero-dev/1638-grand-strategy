@@ -73,7 +73,7 @@ This image depicts portions of Europe as it was in 1638. This map is different t
 
 ### 3 - Province Editor Example
 
-This is the province editor. Current editable province properties are their name and feudal rank. More properties will be editable in the future. When the **submit** button is clicked, changed data is saved to the province_data JSON file where it persists in memory and becomes non-volatile.
+This is the province editor. Current editable province properties are their name and feudal rank. More properties will be editable in the future. When the **submit** button is clicked, the province data is updated and serialized into a JSON file, allowing changes to persist across application sessions.
 
 <img width="1572" height="878" alt="image" src="https://github.com/user-attachments/assets/dc79ca2b-1c2d-4bc8-9973-ad3f2805b004" />
 
