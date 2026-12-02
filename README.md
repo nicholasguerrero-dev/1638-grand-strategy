@@ -78,3 +78,12 @@ This is the province editor. Current editable province properties are their name
 <img width="1572" height="878" alt="image" src="https://github.com/user-attachments/assets/dc79ca2b-1c2d-4bc8-9973-ad3f2805b004" />
 
 <img width="477" height="536" alt="image" src="https://github.com/user-attachments/assets/73abaa0b-892e-44f9-9861-5891cb9582d7" />
+
+## Download Instructions
+
+1. Clone or download this repository.
+2. Open Unity Hub.
+3. Select Add Project from Disk.
+4. Navigate to the downloaded project folder.
+5. Open the project using the compatible Unity Editor version.
+6. Open the main scene and enter Play Mode.
