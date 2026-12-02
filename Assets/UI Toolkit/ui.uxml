@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <ui:Button text="Create" name="createButton" style="align-self: flex-end; width: 10%; height: 5%; top: 50%; font-size: 45px; -unity-font-style: normal; color: rgb(55, 63, 72); background-color: rgb(195, 195, 195);"/>
+    <ui:Label text="text" name="messageLabel" style="height: 15%; width: 100%; -unity-text-align: middle-center; font-size: 90px; color: rgb(255, 255, 255); -unity-font-style: italic; top: 0%; visibility: hidden;"/>
+    <ui:VisualElement name="editorMenu" enabled="true" style="flex-grow: 1; width: 700px; height: 200px; position: absolute; left: 40%; bottom: 600px; background-color: rgb(195, 195, 195); visibility: hidden;">
+        <ui:TextField label="Name" placeholder-text="text" name="nameField" style="height: 40%; font-size: 30px; -unity-text-align: middle-center; color: rgb(55, 63, 72); -unity-font-style: normal;"/>
+        <ui:EnumField label="Type" value="Center" type="UnityEngine.TextAlignment, UnityEngine.TextRenderingModule" name="provinceTypeEnum" style="font-size: 35px; -unity-text-align: middle-center; height: 40%; color: rgb(55, 63, 72);"/>
+    </ui:VisualElement>
+    <ui:Button text="State" name="stateButton" style="align-self: flex-end; width: 10%; height: 5%; top: 50%; font-size: 45px; -unity-font-style: normal; color: rgb(55, 63, 72); background-color: rgb(195, 195, 195);"/>
+</ui:UXML>

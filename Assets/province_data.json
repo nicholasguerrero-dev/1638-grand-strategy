@@ -1,0 +1,6768 @@
+{
+    "provinces": [
+        {
+            "id": 0,
+            "name": "France",
+            "color": {
+                "r": 224,
+                "g": 232,
+                "b": 255,
+                "a": 255
+            },
+            "colorHex": "E0E8FF",
+            "provinceType": 18,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                185,
+                189,
+                191,
+                265,
+                231,
+                248,
+                245,
+                246,
+                224,
+                329,
+                183,
+                195,
+                114,
+                128,
+                166,
+                42,
+                156,
+                323,
+                321,
+                131,
+                134,
+                84,
+                108,
+                94,
+                102,
+                80,
+                29,
+                27,
+                35,
+                38,
+                46,
+                63,
+                89,
+                124,
+                133,
+                111,
+                146,
+                125,
+                66,
+                51,
+                78,
+                40,
+                98,
+                141,
+                136,
+                140,
+                130,
+                112,
+                100,
+                121,
+                92,
+                117,
+                110,
+                79,
+                142,
+                129,
+                106,
+                158,
+                145,
+                144,
+                135,
+                118,
+                101,
+                109,
+                56,
+                81,
+                75,
+                49,
+                50,
+                37,
+                48,
+                85,
+                316,
+                318,
+                315,
+                2,
+                6,
+                13,
+                11,
+                317,
+                12,
+                3,
+                14,
+                15,
+                41,
+                335,
+                337,
+                338,
+                339,
+                336,
+                341,
+                340,
+                331,
+                333,
+                332,
+                334,
+                342,
+                356,
+                352,
+                357,
+                184,
+                230
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 1,
+            "name": "province_1",
+            "color": {
+                "r": 242,
+                "g": 198,
+                "b": 210,
+                "a": 255
+            },
+            "colorHex": "F2C6D2",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 2,
+            "name": "province_2",
+            "color": {
+                "r": 242,
+                "g": 204,
+                "b": 142,
+                "a": 255
+            },
+            "colorHex": "F2CC8E",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 3,
+            "name": "Provence",
+            "color": {
+                "r": 188,
+                "g": 62,
+                "b": 37,
+                "a": 255
+            },
+            "colorHex": "BC3E25",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 4,
+            "name": "Toulose",
+            "color": {
+                "r": 224,
+                "g": 255,
+                "b": 236,
+                "a": 255
+            },
+            "colorHex": "E0FFEC",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 5,
+            "name": "province_5",
+            "color": {
+                "r": 175,
+                "g": 232,
+                "b": 255,
+                "a": 255
+            },
+            "colorHex": "AFE8FF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 6,
+            "name": "province_6",
+            "color": {
+                "r": 242,
+                "g": 221,
+                "b": 140,
+                "a": 255
+            },
+            "colorHex": "F2DD8C",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 7,
+            "name": "province_7",
+            "color": {
+                "r": 244,
+                "g": 255,
+                "b": 168,
+                "a": 255
+            },
+            "colorHex": "F4FFA8",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 8,
+            "name": "province_8",
+            "color": {
+                "r": 201,
+                "g": 215,
+                "b": 255,
+                "a": 255
+            },
+            "colorHex": "C9D7FF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 9,
+            "name": "Nice",
+            "color": {
+                "r": 186,
+                "g": 111,
+                "b": 98,
+                "a": 255
+            },
+            "colorHex": "BA6F62",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 10,
+            "name": "Venaissin",
+            "color": {
+                "r": 216,
+                "g": 138,
+                "b": 54,
+                "a": 255
+            },
+            "colorHex": "D88A36",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 11,
+            "name": "province_11",
+            "color": {
+                "r": 255,
+                "g": 207,
+                "b": 153,
+                "a": 255
+            },
+            "colorHex": "FFCF99",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 12,
+            "name": "Dauphiné",
+            "color": {
+                "r": 151,
+                "g": 193,
+                "b": 122,
+                "a": 255
+            },
+            "colorHex": "97C17A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 13,
+            "name": "province_13",
+            "color": {
+                "r": 255,
+                "g": 175,
+                "b": 190,
+                "a": 255
+            },
+            "colorHex": "FFAFBE",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 14,
+            "name": "province_14",
+            "color": {
+                "r": 191,
+                "g": 175,
+                "b": 84,
+                "a": 255
+            },
+            "colorHex": "BFAF54",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 15,
+            "name": "province_15",
+            "color": {
+                "r": 124,
+                "g": 146,
+                "b": 186,
+                "a": 255
+            },
+            "colorHex": "7C92BA",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 16,
+            "name": "province_16",
+            "color": {
+                "r": 198,
+                "g": 128,
+                "b": 85,
+                "a": 255
+            },
+            "colorHex": "C68055",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 17,
+            "name": "province_17",
+            "color": {
+                "r": 169,
+                "g": 198,
+                "b": 131,
+                "a": 255
+            },
+            "colorHex": "A9C683",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 18,
+            "name": "province_18",
+            "color": {
+                "r": 186,
+                "g": 76,
+                "b": 57,
+                "a": 255
+            },
+            "colorHex": "BA4C39",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 19,
+            "name": "province_19",
+            "color": {
+                "r": 183,
+                "g": 86,
+                "b": 123,
+                "a": 255
+            },
+            "colorHex": "B7567B",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 20,
+            "name": "province_20",
+            "color": {
+                "r": 224,
+                "g": 157,
+                "b": 89,
+                "a": 255
+            },
+            "colorHex": "E09D59",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 21,
+            "name": "province_21",
+            "color": {
+                "r": 224,
+                "g": 157,
+                "b": 182,
+                "a": 255
+            },
+            "colorHex": "E09DB6",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 22,
+            "name": "province_22",
+            "color": {
+                "r": 183,
+                "g": 198,
+                "b": 151,
+                "a": 255
+            },
+            "colorHex": "B7C697",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 23,
+            "name": "province_23",
+            "color": {
+                "r": 198,
+                "g": 187,
+                "b": 89,
+                "a": 255
+            },
+            "colorHex": "C6BB59",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 24,
+            "name": "province_24",
+            "color": {
+                "r": 242,
+                "g": 231,
+                "b": 205,
+                "a": 255
+            },
+            "colorHex": "F2E7CD",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 25,
+            "name": "province_25",
+            "color": {
+                "r": 196,
+                "g": 154,
+                "b": 86,
+                "a": 255
+            },
+            "colorHex": "C49A56",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 26,
+            "name": "province_26",
+            "color": {
+                "r": 132,
+                "g": 181,
+                "b": 128,
+                "a": 255
+            },
+            "colorHex": "84B580",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 27,
+            "name": "province_27",
+            "color": {
+                "r": 122,
+                "g": 192,
+                "b": 155,
+                "a": 255
+            },
+            "colorHex": "7AC09B",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 28,
+            "name": "province_28",
+            "color": {
+                "r": 198,
+                "g": 140,
+                "b": 125,
+                "a": 255
+            },
+            "colorHex": "C68C7D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 29,
+            "name": "province_29",
+            "color": {
+                "r": 191,
+                "g": 214,
+                "b": 126,
+                "a": 255
+            },
+            "colorHex": "BFD67E",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 30,
+            "name": "province_30",
+            "color": {
+                "r": 181,
+                "g": 121,
+                "b": 123,
+                "a": 255
+            },
+            "colorHex": "B5797B",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 31,
+            "name": "Besançon",
+            "color": {
+                "r": 181,
+                "g": 169,
+                "b": 112,
+                "a": 255
+            },
+            "colorHex": "B5A970",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                26,
+                23,
+                32,
+                39,
+                43,
+                28,
+                24,
+                20,
+                16,
+                18,
+                17,
+                21,
+                19,
+                22,
+                25,
+                30,
+                33,
+                71,
+                86,
+                74,
+                72,
+                64,
+                53,
+                55,
+                57,
+                62,
+                60,
+                68,
+                65,
+                69,
+                47,
+                52
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 32,
+            "name": "province_32",
+            "color": {
+                "r": 198,
+                "g": 93,
+                "b": 133,
+                "a": 255
+            },
+            "colorHex": "C65D85",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 33,
+            "name": "province_33",
+            "color": {
+                "r": 142,
+                "g": 175,
+                "b": 169,
+                "a": 255
+            },
+            "colorHex": "8EAFA9",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 34,
+            "name": "province_34",
+            "color": {
+                "r": 234,
+                "g": 184,
+                "b": 133,
+                "a": 255
+            },
+            "colorHex": "EAB885",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 36,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 35,
+            "name": "province_35",
+            "color": {
+                "r": 153,
+                "g": 212,
+                "b": 128,
+                "a": 255
+            },
+            "colorHex": "99D480",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 36,
+            "name": "province_36",
+            "color": {
+                "r": 234,
+                "g": 170,
+                "b": 68,
+                "a": 255
+            },
+            "colorHex": "EAAA44",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                44,
+                34
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 37,
+            "name": "province_37",
+            "color": {
+                "r": 109,
+                "g": 184,
+                "b": 125,
+                "a": 255
+            },
+            "colorHex": "6DB87D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 38,
+            "name": "province_38",
+            "color": {
+                "r": 151,
+                "g": 203,
+                "b": 167,
+                "a": 255
+            },
+            "colorHex": "97CBA7",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 39,
+            "name": "province_39",
+            "color": {
+                "r": 181,
+                "g": 146,
+                "b": 83,
+                "a": 255
+            },
+            "colorHex": "B59253",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 40,
+            "name": "province_40",
+            "color": {
+                "r": 169,
+                "g": 84,
+                "b": 144,
+                "a": 255
+            },
+            "colorHex": "A95490",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 41,
+            "name": "province_41",
+            "color": {
+                "r": 120,
+                "g": 160,
+                "b": 150,
+                "a": 255
+            },
+            "colorHex": "78A096",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 42,
+            "name": "province_42",
+            "color": {
+                "r": 143,
+                "g": 193,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "8FC1B5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 43,
+            "name": "province_43",
+            "color": {
+                "r": 181,
+                "g": 107,
+                "b": 65,
+                "a": 255
+            },
+            "colorHex": "B56B41",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 44,
+            "name": "province_44",
+            "color": {
+                "r": 146,
+                "g": 149,
+                "b": 178,
+                "a": 255
+            },
+            "colorHex": "9295B2",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 36,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 45,
+            "name": "province_45",
+            "color": {
+                "r": 255,
+                "g": 215,
+                "b": 137,
+                "a": 255
+            },
+            "colorHex": "FFD789",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 46,
+            "name": "province_46",
+            "color": {
+                "r": 122,
+                "g": 186,
+                "b": 110,
+                "a": 255
+            },
+            "colorHex": "7ABA6E",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 47,
+            "name": "province_47",
+            "color": {
+                "r": 198,
+                "g": 109,
+                "b": 124,
+                "a": 255
+            },
+            "colorHex": "C66D7C",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 48,
+            "name": "province_48",
+            "color": {
+                "r": 66,
+                "g": 174,
+                "b": 125,
+                "a": 255
+            },
+            "colorHex": "42AE7D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 49,
+            "name": "province_49",
+            "color": {
+                "r": 202,
+                "g": 162,
+                "b": 190,
+                "a": 255
+            },
+            "colorHex": "CAA2BE",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 50,
+            "name": "province_50",
+            "color": {
+                "r": 207,
+                "g": 125,
+                "b": 172,
+                "a": 255
+            },
+            "colorHex": "CF7DAC",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 51,
+            "name": "province_51",
+            "color": {
+                "r": 212,
+                "g": 145,
+                "b": 110,
+                "a": 255
+            },
+            "colorHex": "D4916E",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 52,
+            "name": "province_52",
+            "color": {
+                "r": 198,
+                "g": 162,
+                "b": 63,
+                "a": 255
+            },
+            "colorHex": "C6A23F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 53,
+            "name": "province_53",
+            "color": {
+                "r": 180,
+                "g": 152,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "B498B5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 54,
+            "name": "Mulhouse",
+            "color": {
+                "r": 193,
+                "g": 102,
+                "b": 65,
+                "a": 255
+            },
+            "colorHex": "C16641",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 55,
+            "name": "province_55",
+            "color": {
+                "r": 188,
+                "g": 204,
+                "b": 124,
+                "a": 255
+            },
+            "colorHex": "BCCC7C",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 56,
+            "name": "province_56",
+            "color": {
+                "r": 141,
+                "g": 88,
+                "b": 150,
+                "a": 255
+            },
+            "colorHex": "8D5896",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 57,
+            "name": "province_57",
+            "color": {
+                "r": 178,
+                "g": 117,
+                "b": 67,
+                "a": 255
+            },
+            "colorHex": "B27543",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 58,
+            "name": "province_58",
+            "color": {
+                "r": 115,
+                "g": 96,
+                "b": 165,
+                "a": 255
+            },
+            "colorHex": "7360A5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 59,
+            "name": "Lorraine",
+            "color": {
+                "r": 239,
+                "g": 215,
+                "b": 117,
+                "a": 255
+            },
+            "colorHex": "EFD775",
+            "provinceType": 14,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                169,
+                167,
+                159,
+                165,
+                149,
+                319,
+                150,
+                178,
+                322,
+                174,
+                345,
+                351,
+                353,
+                354
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 60,
+            "name": "province_60",
+            "color": {
+                "r": 181,
+                "g": 171,
+                "b": 198,
+                "a": 255
+            },
+            "colorHex": "B5ABC6",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 61,
+            "name": "province_61",
+            "color": {
+                "r": 163,
+                "g": 173,
+                "b": 186,
+                "a": 255
+            },
+            "colorHex": "A3ADBA",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 62,
+            "name": "province_62",
+            "color": {
+                "r": 136,
+                "g": 206,
+                "b": 206,
+                "a": 255
+            },
+            "colorHex": "88CECE",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 63,
+            "name": "province_63",
+            "color": {
+                "r": 199,
+                "g": 104,
+                "b": 66,
+                "a": 255
+            },
+            "colorHex": "C76842",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 64,
+            "name": "province_64",
+            "color": {
+                "r": 181,
+                "g": 133,
+                "b": 130,
+                "a": 255
+            },
+            "colorHex": "B58582",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 65,
+            "name": "province_65",
+            "color": {
+                "r": 181,
+                "g": 126,
+                "b": 171,
+                "a": 255
+            },
+            "colorHex": "B57EAB",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 66,
+            "name": "province_66",
+            "color": {
+                "r": 223,
+                "g": 181,
+                "b": 159,
+                "a": 255
+            },
+            "colorHex": "DFB59F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 67,
+            "name": "province_67",
+            "color": {
+                "r": 183,
+                "g": 121,
+                "b": 97,
+                "a": 255
+            },
+            "colorHex": "B77961",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 68,
+            "name": "province_68",
+            "color": {
+                "r": 175,
+                "g": 125,
+                "b": 107,
+                "a": 255
+            },
+            "colorHex": "AF7D6B",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 69,
+            "name": "province_69",
+            "color": {
+                "r": 167,
+                "g": 76,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "A74CB5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 70,
+            "name": "province_70",
+            "color": {
+                "r": 181,
+                "g": 167,
+                "b": 106,
+                "a": 255
+            },
+            "colorHex": "B5A76A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 71,
+            "name": "province_71",
+            "color": {
+                "r": 164,
+                "g": 181,
+                "b": 169,
+                "a": 255
+            },
+            "colorHex": "A4B5A9",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 72,
+            "name": "province_72",
+            "color": {
+                "r": 121,
+                "g": 181,
+                "b": 177,
+                "a": 255
+            },
+            "colorHex": "79B5B1",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 73,
+            "name": "province_73",
+            "color": {
+                "r": 170,
+                "g": 158,
+                "b": 186,
+                "a": 255
+            },
+            "colorHex": "AA9EBA",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 74,
+            "name": "province_74",
+            "color": {
+                "r": 128,
+                "g": 181,
+                "b": 112,
+                "a": 255
+            },
+            "colorHex": "80B570",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 75,
+            "name": "province_75",
+            "color": {
+                "r": 239,
+                "g": 205,
+                "b": 230,
+                "a": 255
+            },
+            "colorHex": "EFCDE6",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 76,
+            "name": "province_76",
+            "color": {
+                "r": 117,
+                "g": 128,
+                "b": 183,
+                "a": 255
+            },
+            "colorHex": "7580B7",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 77,
+            "name": "province_77",
+            "color": {
+                "r": 211,
+                "g": 105,
+                "b": 176,
+                "a": 255
+            },
+            "colorHex": "D369B0",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 78,
+            "name": "province_78",
+            "color": {
+                "r": 234,
+                "g": 196,
+                "b": 151,
+                "a": 255
+            },
+            "colorHex": "EAC497",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 79,
+            "name": "province_79",
+            "color": {
+                "r": 135,
+                "g": 190,
+                "b": 201,
+                "a": 255
+            },
+            "colorHex": "87BEC9",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 80,
+            "name": "Münster",
+            "color": {
+                "r": 196,
+                "g": 113,
+                "b": 138,
+                "a": 255
+            },
+            "colorHex": "C4718A",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 81,
+            "name": "province_81",
+            "color": {
+                "r": 158,
+                "g": 102,
+                "b": 141,
+                "a": 255
+            },
+            "colorHex": "9E668D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 82,
+            "name": "Rappoltstein",
+            "color": {
+                "r": 94,
+                "g": 188,
+                "b": 138,
+                "a": 255
+            },
+            "colorHex": "5EBC8A",
+            "provinceType": 8,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 83,
+            "name": "province_83",
+            "color": {
+                "r": 178,
+                "g": 82,
+                "b": 60,
+                "a": 255
+            },
+            "colorHex": "B2523C",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 84,
+            "name": "Colmar",
+            "color": {
+                "r": 181,
+                "g": 163,
+                "b": 119,
+                "a": 255
+            },
+            "colorHex": "B5A377",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 85,
+            "name": "province_85",
+            "color": {
+                "r": 41,
+                "g": 101,
+                "b": 128,
+                "a": 255
+            },
+            "colorHex": "296580",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 86,
+            "name": "province_86",
+            "color": {
+                "r": 181,
+                "g": 109,
+                "b": 99,
+                "a": 255
+            },
+            "colorHex": "B56D63",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 31,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 87,
+            "name": "province_87",
+            "color": {
+                "r": 163,
+                "g": 193,
+                "b": 122,
+                "a": 255
+            },
+            "colorHex": "A3C17A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 88,
+            "name": "province_88",
+            "color": {
+                "r": 193,
+                "g": 206,
+                "b": 92,
+                "a": 255
+            },
+            "colorHex": "C1CE5C",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 89,
+            "name": "province_89",
+            "color": {
+                "r": 221,
+                "g": 140,
+                "b": 48,
+                "a": 255
+            },
+            "colorHex": "DD8C30",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 90,
+            "name": "province_90",
+            "color": {
+                "r": 175,
+                "g": 147,
+                "b": 150,
+                "a": 255
+            },
+            "colorHex": "AF9396",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 91,
+            "name": "province_91",
+            "color": {
+                "r": 216,
+                "g": 169,
+                "b": 140,
+                "a": 255
+            },
+            "colorHex": "D8A98C",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 92,
+            "name": "province_92",
+            "color": {
+                "r": 203,
+                "g": 125,
+                "b": 200,
+                "a": 255
+            },
+            "colorHex": "CB7DC8",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 93,
+            "name": "province_93",
+            "color": {
+                "r": 219,
+                "g": 211,
+                "b": 144,
+                "a": 255
+            },
+            "colorHex": "DBD390",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 94,
+            "name": "Türkheim",
+            "color": {
+                "r": 225,
+                "g": 237,
+                "b": 135,
+                "a": 255
+            },
+            "colorHex": "E1ED87",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 95,
+            "name": "province_95",
+            "color": {
+                "r": 193,
+                "g": 143,
+                "b": 187,
+                "a": 255
+            },
+            "colorHex": "C18FBB",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 96,
+            "name": "province_96",
+            "color": {
+                "r": 198,
+                "g": 143,
+                "b": 137,
+                "a": 255
+            },
+            "colorHex": "C68F89",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 97,
+            "name": "province_97",
+            "color": {
+                "r": 191,
+                "g": 148,
+                "b": 131,
+                "a": 255
+            },
+            "colorHex": "BF9483",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 98,
+            "name": "province_98",
+            "color": {
+                "r": 25,
+                "g": 144,
+                "b": 214,
+                "a": 255
+            },
+            "colorHex": "1990D6",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 99,
+            "name": "province_99",
+            "color": {
+                "r": 133,
+                "g": 136,
+                "b": 191,
+                "a": 255
+            },
+            "colorHex": "8588BF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 100,
+            "name": "province_100",
+            "color": {
+                "r": 229,
+                "g": 186,
+                "b": 213,
+                "a": 255
+            },
+            "colorHex": "E5BAD5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 101,
+            "name": "province_101",
+            "color": {
+                "r": 159,
+                "g": 202,
+                "b": 178,
+                "a": 255
+            },
+            "colorHex": "9FCAB2",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 102,
+            "name": "Kaysersberg",
+            "color": {
+                "r": 211,
+                "g": 237,
+                "b": 211,
+                "a": 255
+            },
+            "colorHex": "D3EDD3",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 103,
+            "name": "province_103",
+            "color": {
+                "r": 239,
+                "g": 187,
+                "b": 153,
+                "a": 255
+            },
+            "colorHex": "EFBB99",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 104,
+            "name": "province_104",
+            "color": {
+                "r": 155,
+                "g": 193,
+                "b": 173,
+                "a": 255
+            },
+            "colorHex": "9BC1AD",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 105,
+            "name": "province_105",
+            "color": {
+                "r": 198,
+                "g": 178,
+                "b": 97,
+                "a": 255
+            },
+            "colorHex": "C6B261",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 106,
+            "name": "province_106",
+            "color": {
+                "r": 114,
+                "g": 170,
+                "b": 194,
+                "a": 255
+            },
+            "colorHex": "72AAC2",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 107,
+            "name": "Strassburg",
+            "color": {
+                "r": 191,
+                "g": 166,
+                "b": 66,
+                "a": 255
+            },
+            "colorHex": "BFA642",
+            "provinceType": 23,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 108,
+            "name": "Schlettstadt",
+            "color": {
+                "r": 237,
+                "g": 162,
+                "b": 116,
+                "a": 255
+            },
+            "colorHex": "EDA274",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 109,
+            "name": "province_109",
+            "color": {
+                "r": 82,
+                "g": 123,
+                "b": 204,
+                "a": 255
+            },
+            "colorHex": "527BCC",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 110,
+            "name": "province_110",
+            "color": {
+                "r": 67,
+                "g": 169,
+                "b": 190,
+                "a": 255
+            },
+            "colorHex": "43A9BE",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 111,
+            "name": "",
+            "color": {
+                "r": 218,
+                "g": 155,
+                "b": 69,
+                "a": 255
+            },
+            "colorHex": "DA9B45",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 112,
+            "name": "province_112",
+            "color": {
+                "r": 119,
+                "g": 182,
+                "b": 153,
+                "a": 255
+            },
+            "colorHex": "77B699",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 113,
+            "name": "province_113",
+            "color": {
+                "r": 178,
+                "g": 89,
+                "b": 113,
+                "a": 255
+            },
+            "colorHex": "B25971",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 114,
+            "name": "Toul",
+            "color": {
+                "r": 133,
+                "g": 196,
+                "b": 182,
+                "a": 255
+            },
+            "colorHex": "85C4B6",
+            "provinceType": 21,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 115,
+            "name": "province_115",
+            "color": {
+                "r": 177,
+                "g": 201,
+                "b": 206,
+                "a": 255
+            },
+            "colorHex": "B1C9CE",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 116,
+            "name": "province_116",
+            "color": {
+                "r": 125,
+                "g": 89,
+                "b": 175,
+                "a": 255
+            },
+            "colorHex": "7D59AF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 117,
+            "name": "province_117",
+            "color": {
+                "r": 106,
+                "g": 131,
+                "b": 180,
+                "a": 255
+            },
+            "colorHex": "6A83B4",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 118,
+            "name": "province_118",
+            "color": {
+                "r": 153,
+                "g": 113,
+                "b": 146,
+                "a": 255
+            },
+            "colorHex": "997192",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 119,
+            "name": "province_119",
+            "color": {
+                "r": 237,
+                "g": 230,
+                "b": 173,
+                "a": 255
+            },
+            "colorHex": "EDE6AD",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 120,
+            "name": "province_120",
+            "color": {
+                "r": 200,
+                "g": 229,
+                "b": 235,
+                "a": 255
+            },
+            "colorHex": "C8E5EB",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 121,
+            "name": "province_121",
+            "color": {
+                "r": 47,
+                "g": 130,
+                "b": 167,
+                "a": 255
+            },
+            "colorHex": "2F82A7",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 122,
+            "name": "Salm",
+            "color": {
+                "r": 224,
+                "g": 127,
+                "b": 190,
+                "a": 255
+            },
+            "colorHex": "E07FBE",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 123,
+            "name": "province_123",
+            "color": {
+                "r": 209,
+                "g": 201,
+                "b": 177,
+                "a": 255
+            },
+            "colorHex": "D1C9B1",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 124,
+            "name": "province_124",
+            "color": {
+                "r": 194,
+                "g": 116,
+                "b": 58,
+                "a": 255
+            },
+            "colorHex": "C2743A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 125,
+            "name": "province_125",
+            "color": {
+                "r": 216,
+                "g": 100,
+                "b": 19,
+                "a": 255
+            },
+            "colorHex": "D86413",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 126,
+            "name": "Strassburg",
+            "color": {
+                "r": 219,
+                "g": 105,
+                "b": 83,
+                "a": 255
+            },
+            "colorHex": "DB6953",
+            "provinceType": 3,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 127,
+            "name": "province_127",
+            "color": {
+                "r": 183,
+                "g": 128,
+                "b": 97,
+                "a": 255
+            },
+            "colorHex": "B78061",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 128,
+            "name": "Metz",
+            "color": {
+                "r": 196,
+                "g": 179,
+                "b": 239,
+                "a": 255
+            },
+            "colorHex": "C4B3EF",
+            "provinceType": 21,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 129,
+            "name": "province_129",
+            "color": {
+                "r": 106,
+                "g": 130,
+                "b": 179,
+                "a": 255
+            },
+            "colorHex": "6A82B3",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 130,
+            "name": "province_130",
+            "color": {
+                "r": 111,
+                "g": 145,
+                "b": 94,
+                "a": 255
+            },
+            "colorHex": "6F915E",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 131,
+            "name": "Oberehnheim",
+            "color": {
+                "r": 219,
+                "g": 162,
+                "b": 183,
+                "a": 255
+            },
+            "colorHex": "DBA2B7",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 132,
+            "name": "province_132",
+            "color": {
+                "r": 169,
+                "g": 157,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "A99DB5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 133,
+            "name": "province_133",
+            "color": {
+                "r": 208,
+                "g": 141,
+                "b": 99,
+                "a": 255
+            },
+            "colorHex": "D08D63",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 134,
+            "name": "Rosheim",
+            "color": {
+                "r": 219,
+                "g": 191,
+                "b": 89,
+                "a": 255
+            },
+            "colorHex": "DBBF59",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 135,
+            "name": "province_135",
+            "color": {
+                "r": 172,
+                "g": 225,
+                "b": 192,
+                "a": 255
+            },
+            "colorHex": "ACE1C0",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 136,
+            "name": "province_136",
+            "color": {
+                "r": 137,
+                "g": 143,
+                "b": 191,
+                "a": 255
+            },
+            "colorHex": "898FBF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 137,
+            "name": "province_137",
+            "color": {
+                "r": 224,
+                "g": 147,
+                "b": 47,
+                "a": 255
+            },
+            "colorHex": "E0932F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 138,
+            "name": "Dagsburg",
+            "color": {
+                "r": 224,
+                "g": 157,
+                "b": 118,
+                "a": 255
+            },
+            "colorHex": "E09D76",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 139,
+            "name": "province_139",
+            "color": {
+                "r": 188,
+                "g": 141,
+                "b": 147,
+                "a": 255
+            },
+            "colorHex": "BC8D93",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 140,
+            "name": "province_140",
+            "color": {
+                "r": 221,
+                "g": 190,
+                "b": 221,
+                "a": 255
+            },
+            "colorHex": "DDBEDD",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 141,
+            "name": "province_141",
+            "color": {
+                "r": 219,
+                "g": 167,
+                "b": 71,
+                "a": 255
+            },
+            "colorHex": "DBA747",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 142,
+            "name": "province_142",
+            "color": {
+                "r": 235,
+                "g": 206,
+                "b": 152,
+                "a": 255
+            },
+            "colorHex": "EBCE98",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 143,
+            "name": "province_143",
+            "color": {
+                "r": 104,
+                "g": 134,
+                "b": 183,
+                "a": 255
+            },
+            "colorHex": "6886B7",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 144,
+            "name": "province_144",
+            "color": {
+                "r": 175,
+                "g": 179,
+                "b": 216,
+                "a": 255
+            },
+            "colorHex": "AFB3D8",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 145,
+            "name": "province_145",
+            "color": {
+                "r": 181,
+                "g": 144,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "B590B5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 146,
+            "name": "province_146",
+            "color": {
+                "r": 228,
+                "g": 194,
+                "b": 170,
+                "a": 255
+            },
+            "colorHex": "E4C2AA",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 147,
+            "name": "province_147",
+            "color": {
+                "r": 110,
+                "g": 175,
+                "b": 143,
+                "a": 255
+            },
+            "colorHex": "6EAF8F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 148,
+            "name": "province_148",
+            "color": {
+                "r": 237,
+                "g": 182,
+                "b": 237,
+                "a": 255
+            },
+            "colorHex": "EDB6ED",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 149,
+            "name": "Saarburg",
+            "color": {
+                "r": 188,
+                "g": 105,
+                "b": 177,
+                "a": 255
+            },
+            "colorHex": "BC69B1",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 150,
+            "name": "province_150",
+            "color": {
+                "r": 129,
+                "g": 188,
+                "b": 118,
+                "a": 255
+            },
+            "colorHex": "81BC76",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 151,
+            "name": "province_151",
+            "color": {
+                "r": 72,
+                "g": 77,
+                "b": 214,
+                "a": 255
+            },
+            "colorHex": "484DD6",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 152,
+            "name": "province_152",
+            "color": {
+                "r": 181,
+                "g": 108,
+                "b": 90,
+                "a": 255
+            },
+            "colorHex": "B56C5A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 153,
+            "name": "province_153",
+            "color": {
+                "r": 205,
+                "g": 214,
+                "b": 85,
+                "a": 255
+            },
+            "colorHex": "CDD655",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 154,
+            "name": "province_154",
+            "color": {
+                "r": 56,
+                "g": 166,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "38A6B5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 155,
+            "name": "Saarwerden",
+            "color": {
+                "r": 183,
+                "g": 135,
+                "b": 67,
+                "a": 255
+            },
+            "colorHex": "B78743",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 175,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 156,
+            "name": "Hagenau",
+            "color": {
+                "r": 186,
+                "g": 169,
+                "b": 104,
+                "a": 255
+            },
+            "colorHex": "BAA968",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 157,
+            "name": "province_157",
+            "color": {
+                "r": 124,
+                "g": 121,
+                "b": 183,
+                "a": 255
+            },
+            "colorHex": "7C79B7",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 158,
+            "name": "province_158",
+            "color": {
+                "r": 242,
+                "g": 210,
+                "b": 42,
+                "a": 255
+            },
+            "colorHex": "F2D22A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 159,
+            "name": "province_159",
+            "color": {
+                "r": 171,
+                "g": 188,
+                "b": 94,
+                "a": 255
+            },
+            "colorHex": "ABBC5E",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 160,
+            "name": "province_160",
+            "color": {
+                "r": 181,
+                "g": 123,
+                "b": 72,
+                "a": 255
+            },
+            "colorHex": "B57B48",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 161,
+            "name": "province_161",
+            "color": {
+                "r": 181,
+                "g": 55,
+                "b": 41,
+                "a": 255
+            },
+            "colorHex": "B53729",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 162,
+            "name": "province_162",
+            "color": {
+                "r": 174,
+                "g": 139,
+                "b": 214,
+                "a": 255
+            },
+            "colorHex": "AE8BD6",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 163,
+            "name": "province_163",
+            "color": {
+                "r": 117,
+                "g": 173,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "75ADB5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 164,
+            "name": "province_164",
+            "color": {
+                "r": 177,
+                "g": 132,
+                "b": 183,
+                "a": 255
+            },
+            "colorHex": "B184B7",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 165,
+            "name": "province_165",
+            "color": {
+                "r": 186,
+                "g": 162,
+                "b": 188,
+                "a": 255
+            },
+            "colorHex": "BAA2BC",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 166,
+            "name": "Verdun",
+            "color": {
+                "r": 185,
+                "g": 185,
+                "b": 135,
+                "a": 255
+            },
+            "colorHex": "B9B987",
+            "provinceType": 21,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 167,
+            "name": "province_167",
+            "color": {
+                "r": 159,
+                "g": 166,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "9FA6B5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 168,
+            "name": "Philippsburg",
+            "color": {
+                "r": 181,
+                "g": 92,
+                "b": 102,
+                "a": 255
+            },
+            "colorHex": "B55C66",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 169,
+            "name": "province_169",
+            "color": {
+                "r": 188,
+                "g": 88,
+                "b": 93,
+                "a": 255
+            },
+            "colorHex": "BC585D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 170,
+            "name": "province_170",
+            "color": {
+                "r": 181,
+                "g": 173,
+                "b": 106,
+                "a": 255
+            },
+            "colorHex": "B5AD6A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 171,
+            "name": "Kreichingen",
+            "color": {
+                "r": 193,
+                "g": 136,
+                "b": 122,
+                "a": 255
+            },
+            "colorHex": "C1887A",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 172,
+            "name": "Hanau-Lichtenberg",
+            "color": {
+                "r": 234,
+                "g": 162,
+                "b": 131,
+                "a": 255
+            },
+            "colorHex": "EAA283",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 173,
+            "name": "province_173",
+            "color": {
+                "r": 108,
+                "g": 214,
+                "b": 159,
+                "a": 255
+            },
+            "colorHex": "6CD69F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 174,
+            "name": "province_174",
+            "color": {
+                "r": 178,
+                "g": 114,
+                "b": 167,
+                "a": 255
+            },
+            "colorHex": "B272A7",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 175,
+            "name": "Nassau-Saarbrücken",
+            "color": {
+                "r": 196,
+                "g": 144,
+                "b": 72,
+                "a": 255
+            },
+            "colorHex": "C49048",
+            "provinceType": 15,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                343,
+                155
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 176,
+            "name": "Thoinville",
+            "color": {
+                "r": 198,
+                "g": 161,
+                "b": 115,
+                "a": 255
+            },
+            "colorHex": "C6A173",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 182,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 177,
+            "name": "Chiny",
+            "color": {
+                "r": 211,
+                "g": 171,
+                "b": 122,
+                "a": 255
+            },
+            "colorHex": "D3AB7A",
+            "provinceType": 8,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 182,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 178,
+            "name": "province_178",
+            "color": {
+                "r": 183,
+                "g": 157,
+                "b": 51,
+                "a": 255
+            },
+            "colorHex": "B79D33",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 179,
+            "name": "province_179",
+            "color": {
+                "r": 162,
+                "g": 178,
+                "b": 141,
+                "a": 255
+            },
+            "colorHex": "A2B28D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 180,
+            "name": "province_180",
+            "color": {
+                "r": 135,
+                "g": 98,
+                "b": 175,
+                "a": 255
+            },
+            "colorHex": "8762AF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 181,
+            "name": "Trier",
+            "color": {
+                "r": 193,
+                "g": 102,
+                "b": 117,
+                "a": 255
+            },
+            "colorHex": "C16675",
+            "provinceType": 20,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 182,
+            "name": "Luxemburg",
+            "color": {
+                "r": 240,
+                "g": 207,
+                "b": 164,
+                "a": 255
+            },
+            "colorHex": "F0CFA4",
+            "provinceType": 14,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                177,
+                176,
+                199,
+                186,
+                187,
+                349,
+                358
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 183,
+            "name": "Vermandois",
+            "color": {
+                "r": 204,
+                "g": 103,
+                "b": 63,
+                "a": 255
+            },
+            "colorHex": "CC673F",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 184,
+            "name": "Sedan",
+            "color": {
+                "r": 206,
+                "g": 196,
+                "b": 101,
+                "a": 255
+            },
+            "colorHex": "CEC465",
+            "provinceType": 17,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 185,
+            "name": "Amiens",
+            "color": {
+                "r": 168,
+                "g": 204,
+                "b": 108,
+                "a": 255
+            },
+            "colorHex": "A8CC6C",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 186,
+            "name": "province_186",
+            "color": {
+                "r": 209,
+                "g": 178,
+                "b": 142,
+                "a": 255
+            },
+            "colorHex": "D1B28E",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 182,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 187,
+            "name": "province_187",
+            "color": {
+                "r": 226,
+                "g": 195,
+                "b": 156,
+                "a": 255
+            },
+            "colorHex": "E2C39C",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 182,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 188,
+            "name": "Bouillon",
+            "color": {
+                "r": 103,
+                "g": 112,
+                "b": 156,
+                "a": 255
+            },
+            "colorHex": "67709C",
+            "provinceType": 14,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [
+                359,
+                360
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 189,
+            "name": "Eu",
+            "color": {
+                "r": 204,
+                "g": 190,
+                "b": 71,
+                "a": 255
+            },
+            "colorHex": "CCBE47",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 190,
+            "name": "Ourt",
+            "color": {
+                "r": 239,
+                "g": 194,
+                "b": 139,
+                "a": 255
+            },
+            "colorHex": "EFC28B",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 191,
+            "name": "Ponthieu",
+            "color": {
+                "r": 170,
+                "g": 158,
+                "b": 216,
+                "a": 255
+            },
+            "colorHex": "AA9ED8",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 192,
+            "name": "Liège",
+            "color": {
+                "r": 153,
+                "g": 90,
+                "b": 124,
+                "a": 255
+            },
+            "colorHex": "995A7C",
+            "provinceType": 20,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                253,
+                250,
+                279,
+                277,
+                276,
+                274,
+                273,
+                205,
+                207,
+                210,
+                206,
+                208,
+                188,
+                190
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 193,
+            "name": "Hainaut",
+            "color": {
+                "r": 234,
+                "g": 200,
+                "b": 199,
+                "a": 255
+            },
+            "colorHex": "EAC8C7",
+            "provinceType": 8,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                239,
+                251,
+                222,
+                212,
+                216,
+                209,
+                194,
+                219,
+                198,
+                244,
+                200,
+                211
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 194,
+            "name": "Maubeuge",
+            "color": {
+                "r": 219,
+                "g": 164,
+                "b": 164,
+                "a": 255
+            },
+            "colorHex": "DBA4A4",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 195,
+            "name": "Cambrai",
+            "color": {
+                "r": 171,
+                "g": 106,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "AB6AB5",
+            "provinceType": 20,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 196,
+            "name": "Namur",
+            "color": {
+                "r": 249,
+                "g": 236,
+                "b": 219,
+                "a": 255
+            },
+            "colorHex": "F9ECDB",
+            "provinceType": 12,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                218
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 197,
+            "name": "Artois",
+            "color": {
+                "r": 235,
+                "g": 192,
+                "b": 139,
+                "a": 255
+            },
+            "colorHex": "EBC08B",
+            "provinceType": 8,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                243,
+                215,
+                214
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 198,
+            "name": "province_198",
+            "color": {
+                "r": 192,
+                "g": 208,
+                "b": 216,
+                "a": 255
+            },
+            "colorHex": "C0D0D8",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 199,
+            "name": "province_199",
+            "color": {
+                "r": 156,
+                "g": 183,
+                "b": 88,
+                "a": 255
+            },
+            "colorHex": "9CB758",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 182,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 200,
+            "name": "province_200",
+            "color": {
+                "r": 113,
+                "g": 122,
+                "b": 127,
+                "a": 255
+            },
+            "colorHex": "717A7F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 201,
+            "name": "province_201",
+            "color": {
+                "r": 226,
+                "g": 234,
+                "b": 255,
+                "a": 255
+            },
+            "colorHex": "E2EAFF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 202,
+            "name": "province_202",
+            "color": {
+                "r": 227,
+                "g": 234,
+                "b": 255,
+                "a": 255
+            },
+            "colorHex": "E3EAFF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 203,
+            "name": "province_203",
+            "color": {
+                "r": 229,
+                "g": 235,
+                "b": 255,
+                "a": 255
+            },
+            "colorHex": "E5EBFF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 204,
+            "name": "province_204",
+            "color": {
+                "r": 225,
+                "g": 232,
+                "b": 255,
+                "a": 255
+            },
+            "colorHex": "E1E8FF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 205,
+            "name": "province_205",
+            "color": {
+                "r": 162,
+                "g": 216,
+                "b": 200,
+                "a": 255
+            },
+            "colorHex": "A2D8C8",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 206,
+            "name": "province_206",
+            "color": {
+                "r": 216,
+                "g": 128,
+                "b": 101,
+                "a": 255
+            },
+            "colorHex": "D88065",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 207,
+            "name": "province_207",
+            "color": {
+                "r": 252,
+                "g": 201,
+                "b": 222,
+                "a": 255
+            },
+            "colorHex": "FCC9DE",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 208,
+            "name": "province_208",
+            "color": {
+                "r": 216,
+                "g": 169,
+                "b": 147,
+                "a": 255
+            },
+            "colorHex": "D8A993",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 209,
+            "name": "province_209",
+            "color": {
+                "r": 197,
+                "g": 198,
+                "b": 219,
+                "a": 255
+            },
+            "colorHex": "C5C6DB",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 210,
+            "name": "province_210",
+            "color": {
+                "r": 158,
+                "g": 198,
+                "b": 216,
+                "a": 255
+            },
+            "colorHex": "9EC6D8",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 211,
+            "name": "province_211",
+            "color": {
+                "r": 204,
+                "g": 159,
+                "b": 159,
+                "a": 255
+            },
+            "colorHex": "CC9F9F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 212,
+            "name": "Barbançon",
+            "color": {
+                "r": 204,
+                "g": 175,
+                "b": 175,
+                "a": 255
+            },
+            "colorHex": "CCAFAF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 213,
+            "name": "province_213",
+            "color": {
+                "r": 190,
+                "g": 204,
+                "b": 114,
+                "a": 255
+            },
+            "colorHex": "BECC72",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 218,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 214,
+            "name": "province_214",
+            "color": {
+                "r": 237,
+                "g": 182,
+                "b": 94,
+                "a": 255
+            },
+            "colorHex": "EDB65E",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 197,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 215,
+            "name": "Saint-Pol",
+            "color": {
+                "r": 234,
+                "g": 145,
+                "b": 155,
+                "a": 255
+            },
+            "colorHex": "EA919B",
+            "provinceType": 8,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 197,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 216,
+            "name": "province_216",
+            "color": {
+                "r": 221,
+                "g": 210,
+                "b": 220,
+                "a": 255
+            },
+            "colorHex": "DDD2DC",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 217,
+            "name": "Avignon",
+            "color": {
+                "r": 214,
+                "g": 110,
+                "b": 102,
+                "a": 255
+            },
+            "colorHex": "D66E66",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 218,
+            "name": "province_218",
+            "color": {
+                "r": 204,
+                "g": 194,
+                "b": 132,
+                "a": 255
+            },
+            "colorHex": "CCC284",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 196,
+            "ownedProvinceIds": [
+                213
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 219,
+            "name": "Valenciennes",
+            "color": {
+                "r": 216,
+                "g": 121,
+                "b": 121,
+                "a": 255
+            },
+            "colorHex": "D87979",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 220,
+            "name": "Stavelot-Malmedy",
+            "color": {
+                "r": 216,
+                "g": 98,
+                "b": 58,
+                "a": 255
+            },
+            "colorHex": "D8623A",
+            "provinceType": 18,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 221,
+            "name": "province_221",
+            "color": {
+                "r": 204,
+                "g": 130,
+                "b": 140,
+                "a": 255
+            },
+            "colorHex": "CC828C",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 222,
+            "name": "Binche",
+            "color": {
+                "r": 239,
+                "g": 206,
+                "b": 206,
+                "a": 255
+            },
+            "colorHex": "EFCECE",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 223,
+            "name": "province_223",
+            "color": {
+                "r": 204,
+                "g": 193,
+                "b": 138,
+                "a": 255
+            },
+            "colorHex": "CCC18A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 224,
+            "name": "province_224",
+            "color": {
+                "r": 204,
+                "g": 158,
+                "b": 106,
+                "a": 255
+            },
+            "colorHex": "CC9E6A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 225,
+            "name": "province_225",
+            "color": {
+                "r": 204,
+                "g": 197,
+                "b": 112,
+                "a": 255
+            },
+            "colorHex": "CCC570",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 226,
+            "name": "province_226",
+            "color": {
+                "r": 204,
+                "g": 178,
+                "b": 95,
+                "a": 255
+            },
+            "colorHex": "CCB25F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 227,
+            "name": "Lille",
+            "color": {
+                "r": 204,
+                "g": 118,
+                "b": 144,
+                "a": 255
+            },
+            "colorHex": "CC7690",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 228,
+            "name": "province_228",
+            "color": {
+                "r": 204,
+                "g": 150,
+                "b": 93,
+                "a": 255
+            },
+            "colorHex": "CC965D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 229,
+            "name": "Cologne",
+            "color": {
+                "r": 124,
+                "g": 183,
+                "b": 135,
+                "a": 255
+            },
+            "colorHex": "7CB787",
+            "provinceType": 21,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 230,
+            "name": "Boulogne",
+            "color": {
+                "r": 156,
+                "g": 165,
+                "b": 132,
+                "a": 255
+            },
+            "colorHex": "9CA584",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 231,
+            "name": "province_231",
+            "color": {
+                "r": 117,
+                "g": 141,
+                "b": 214,
+                "a": 255
+            },
+            "colorHex": "758DD6",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 232,
+            "name": "Brabant",
+            "color": {
+                "r": 253,
+                "g": 222,
+                "b": 30,
+                "a": 255
+            },
+            "colorHex": "FDDE1E",
+            "provinceType": 14,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                275
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 233,
+            "name": "province_233",
+            "color": {
+                "r": 204,
+                "g": 194,
+                "b": 161,
+                "a": 255
+            },
+            "colorHex": "CCC2A1",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 234,
+            "name": "province_234",
+            "color": {
+                "r": 219,
+                "g": 197,
+                "b": 173,
+                "a": 255
+            },
+            "colorHex": "DBC5AD",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 241,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 235,
+            "name": "Jülich",
+            "color": {
+                "r": 127,
+                "g": 145,
+                "b": 196,
+                "a": 255
+            },
+            "colorHex": "7F91C4",
+            "provinceType": 12,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 236,
+            "name": "province_236",
+            "color": {
+                "r": 252,
+                "g": 223,
+                "b": 52,
+                "a": 255
+            },
+            "colorHex": "FCDF34",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 237,
+            "name": "province_237",
+            "color": {
+                "r": 235,
+                "g": 204,
+                "b": 201,
+                "a": 255
+            },
+            "colorHex": "EBCCC9",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 238,
+            "name": "province_238",
+            "color": {
+                "r": 160,
+                "g": 137,
+                "b": 114,
+                "a": 255
+            },
+            "colorHex": "A08972",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 241,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 239,
+            "name": "Ath",
+            "color": {
+                "r": 216,
+                "g": 171,
+                "b": 171,
+                "a": 255
+            },
+            "colorHex": "D8ABAB",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 240,
+            "name": "Limburg",
+            "color": {
+                "r": 242,
+                "g": 222,
+                "b": 221,
+                "a": 255
+            },
+            "colorHex": "F2DEDD",
+            "provinceType": 12,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 241,
+            "name": "Tournai",
+            "color": {
+                "r": 245,
+                "g": 221,
+                "b": 193,
+                "a": 255
+            },
+            "colorHex": "F5DDC1",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                242,
+                234,
+                238
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 242,
+            "name": "province_242",
+            "color": {
+                "r": 239,
+                "g": 216,
+                "b": 189,
+                "a": 255
+            },
+            "colorHex": "EFD8BD",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 241,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 243,
+            "name": "Saint-Omer",
+            "color": {
+                "r": 234,
+                "g": 167,
+                "b": 96,
+                "a": 255
+            },
+            "colorHex": "EAA760",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 197,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 244,
+            "name": "province_244",
+            "color": {
+                "r": 249,
+                "g": 225,
+                "b": 197,
+                "a": 255
+            },
+            "colorHex": "F9E1C5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 245,
+            "name": "province_245",
+            "color": {
+                "r": 214,
+                "g": 203,
+                "b": 109,
+                "a": 255
+            },
+            "colorHex": "D6CB6D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 246,
+            "name": "province_246",
+            "color": {
+                "r": 214,
+                "g": 116,
+                "b": 70,
+                "a": 255
+            },
+            "colorHex": "D67446",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 247,
+            "name": "province_247",
+            "color": {
+                "r": 156,
+                "g": 214,
+                "b": 169,
+                "a": 255
+            },
+            "colorHex": "9CD6A9",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 254,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 248,
+            "name": "province_248",
+            "color": {
+                "r": 205,
+                "g": 214,
+                "b": 177,
+                "a": 255
+            },
+            "colorHex": "CDD6B1",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 249,
+            "name": "Flanders",
+            "color": {
+                "r": 208,
+                "g": 122,
+                "b": 121,
+                "a": 255
+            },
+            "colorHex": "D07A79",
+            "provinceType": 8,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                278,
+                256,
+                255,
+                258,
+                261,
+                270,
+                262,
+                252,
+                227,
+                233,
+                228,
+                226,
+                225,
+                330,
+                221
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 250,
+            "name": "province_250",
+            "color": {
+                "r": 178,
+                "g": 204,
+                "b": 102,
+                "a": 255
+            },
+            "colorHex": "B2CC66",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 251,
+            "name": "Enghien",
+            "color": {
+                "r": 219,
+                "g": 189,
+                "b": 188,
+                "a": 255
+            },
+            "colorHex": "DBBDBC",
+            "provinceType": 14,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 193,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 252,
+            "name": "province_252",
+            "color": {
+                "r": 144,
+                "g": 153,
+                "b": 88,
+                "a": 255
+            },
+            "colorHex": "909958",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 253,
+            "name": "Loon",
+            "color": {
+                "r": 198,
+                "g": 132,
+                "b": 123,
+                "a": 255
+            },
+            "colorHex": "C6847B",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 254,
+            "name": "Overmass",
+            "color": {
+                "r": 216,
+                "g": 91,
+                "b": 84,
+                "a": 255
+            },
+            "colorHex": "D85B54",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                257,
+                247,
+                260,
+                259,
+                268,
+                267,
+                264,
+                263
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 255,
+            "name": "West Flanders",
+            "color": {
+                "r": 206,
+                "g": 145,
+                "b": 130,
+                "a": 255
+            },
+            "colorHex": "CE9182",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 256,
+            "name": "province_256",
+            "color": {
+                "r": 206,
+                "g": 140,
+                "b": 121,
+                "a": 255
+            },
+            "colorHex": "CE8C79",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 257,
+            "name": "province_257",
+            "color": {
+                "r": 214,
+                "g": 196,
+                "b": 139,
+                "a": 255
+            },
+            "colorHex": "D6C48B",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 254,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 258,
+            "name": "Veurne",
+            "color": {
+                "r": 206,
+                "g": 138,
+                "b": 138,
+                "a": 255
+            },
+            "colorHex": "CE8A8A",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 259,
+            "name": "province_259",
+            "color": {
+                "r": 211,
+                "g": 103,
+                "b": 84,
+                "a": 255
+            },
+            "colorHex": "D36754",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 254,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 260,
+            "name": "province_260",
+            "color": {
+                "r": 211,
+                "g": 157,
+                "b": 99,
+                "a": 255
+            },
+            "colorHex": "D39D63",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 254,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 261,
+            "name": "province_261",
+            "color": {
+                "r": 193,
+                "g": 164,
+                "b": 104,
+                "a": 255
+            },
+            "colorHex": "C1A468",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 262,
+            "name": "province_262",
+            "color": {
+                "r": 157,
+                "g": 180,
+                "b": 204,
+                "a": 255
+            },
+            "colorHex": "9DB4CC",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 263,
+            "name": "province_263",
+            "color": {
+                "r": 148,
+                "g": 211,
+                "b": 129,
+                "a": 255
+            },
+            "colorHex": "94D381",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 254,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 264,
+            "name": "province_264",
+            "color": {
+                "r": 211,
+                "g": 184,
+                "b": 211,
+                "a": 255
+            },
+            "colorHex": "D3B8D3",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 254,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 265,
+            "name": "Calais",
+            "color": {
+                "r": 145,
+                "g": 106,
+                "b": 204,
+                "a": 255
+            },
+            "colorHex": "916ACC",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 266,
+            "name": "province_266",
+            "color": {
+                "r": 141,
+                "g": 144,
+                "b": 211,
+                "a": 255
+            },
+            "colorHex": "8D90D3",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 267,
+            "name": "province_267",
+            "color": {
+                "r": 211,
+                "g": 195,
+                "b": 194,
+                "a": 255
+            },
+            "colorHex": "D3C3C2",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 254,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 268,
+            "name": "province_268",
+            "color": {
+                "r": 180,
+                "g": 214,
+                "b": 154,
+                "a": 255
+            },
+            "colorHex": "B4D69A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 254,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 269,
+            "name": "Mechelen",
+            "color": {
+                "r": 227,
+                "g": 179,
+                "b": 177,
+                "a": 255
+            },
+            "colorHex": "E3B3B1",
+            "provinceType": 3,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                271
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 270,
+            "name": "Dunkirk",
+            "color": {
+                "r": 171,
+                "g": 206,
+                "b": 174,
+                "a": 255
+            },
+            "colorHex": "ABCEAE",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 271,
+            "name": "Heist-op-den-Berg",
+            "color": {
+                "r": 196,
+                "g": 156,
+                "b": 109,
+                "a": 255
+            },
+            "colorHex": "C49C6D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 269,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 272,
+            "name": "Upper Guelders",
+            "color": {
+                "r": 232,
+                "g": 108,
+                "b": 74,
+                "a": 255
+            },
+            "colorHex": "E86C4A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                286,
+                299,
+                291,
+                287,
+                303,
+                297,
+                296,
+                308,
+                292,
+                295,
+                298,
+                305,
+                302,
+                307,
+                301,
+                300,
+                293,
+                288
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 273,
+            "name": "province_273",
+            "color": {
+                "r": 173,
+                "g": 102,
+                "b": 152,
+                "a": 255
+            },
+            "colorHex": "AD6698",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 274,
+            "name": "province_274",
+            "color": {
+                "r": 34,
+                "g": 27,
+                "b": 135,
+                "a": 255
+            },
+            "colorHex": "221B87",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 275,
+            "name": "Brabant",
+            "color": {
+                "r": 229,
+                "g": 199,
+                "b": 27,
+                "a": 255
+            },
+            "colorHex": "E5C71B",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 232,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 276,
+            "name": "province_276",
+            "color": {
+                "r": 181,
+                "g": 154,
+                "b": 114,
+                "a": 255
+            },
+            "colorHex": "B59A72",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 277,
+            "name": "province_277",
+            "color": {
+                "r": 151,
+                "g": 96,
+                "b": 196,
+                "a": 255
+            },
+            "colorHex": "9760C4",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 278,
+            "name": "Flanders",
+            "color": {
+                "r": 206,
+                "g": 117,
+                "b": 105,
+                "a": 255
+            },
+            "colorHex": "CE7569",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 279,
+            "name": "province_279",
+            "color": {
+                "r": 196,
+                "g": 164,
+                "b": 175,
+                "a": 255
+            },
+            "colorHex": "C4A4AF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 192,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 280,
+            "name": "Zeeland",
+            "color": {
+                "r": 234,
+                "g": 149,
+                "b": 89,
+                "a": 255
+            },
+            "colorHex": "EA9559",
+            "provinceType": 8,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 281,
+            "name": "Cleves",
+            "color": {
+                "r": 224,
+                "g": 213,
+                "b": 221,
+                "a": 255
+            },
+            "colorHex": "E0D5DD",
+            "provinceType": 12,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 282,
+            "name": "province_282",
+            "color": {
+                "r": 196,
+                "g": 140,
+                "b": 94,
+                "a": 255
+            },
+            "colorHex": "C48C5E",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 283,
+            "name": "province_283",
+            "color": {
+                "r": 144,
+                "g": 196,
+                "b": 33,
+                "a": 255
+            },
+            "colorHex": "90C421",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 284,
+            "name": "province_284",
+            "color": {
+                "r": 143,
+                "g": 143,
+                "b": 196,
+                "a": 255
+            },
+            "colorHex": "8F8FC4",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 285,
+            "name": "Holland",
+            "color": {
+                "r": 255,
+                "g": 188,
+                "b": 94,
+                "a": 255
+            },
+            "colorHex": "FFBC5E",
+            "provinceType": 8,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 286,
+            "name": "Nijmegen Quarter",
+            "color": {
+                "r": 173,
+                "g": 195,
+                "b": 198,
+                "a": 255
+            },
+            "colorHex": "ADC3C6",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 287,
+            "name": "province_287",
+            "color": {
+                "r": 224,
+                "g": 202,
+                "b": 161,
+                "a": 255
+            },
+            "colorHex": "E0CAA1",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 288,
+            "name": "province_288",
+            "color": {
+                "r": 229,
+                "g": 130,
+                "b": 140,
+                "a": 255
+            },
+            "colorHex": "E5828C",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 289,
+            "name": "Utrecht",
+            "color": {
+                "r": 232,
+                "g": 143,
+                "b": 155,
+                "a": 255
+            },
+            "colorHex": "E88F9B",
+            "provinceType": 3,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 290,
+            "name": "province_290",
+            "color": {
+                "r": 151,
+                "g": 187,
+                "b": 196,
+                "a": 255
+            },
+            "colorHex": "97BBC4",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 291,
+            "name": "province_291",
+            "color": {
+                "r": 124,
+                "g": 132,
+                "b": 142,
+                "a": 255
+            },
+            "colorHex": "7C848E",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 292,
+            "name": "province_292",
+            "color": {
+                "r": 224,
+                "g": 208,
+                "b": 116,
+                "a": 255
+            },
+            "colorHex": "E0D074",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 293,
+            "name": "province_293",
+            "color": {
+                "r": 177,
+                "g": 224,
+                "b": 180,
+                "a": 255
+            },
+            "colorHex": "B1E0B4",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 294,
+            "name": "province_294",
+            "color": {
+                "r": 226,
+                "g": 226,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "E2E2B5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 295,
+            "name": "province_295",
+            "color": {
+                "r": 125,
+                "g": 181,
+                "b": 224,
+                "a": 255
+            },
+            "colorHex": "7DB5E0",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 296,
+            "name": "province_296",
+            "color": {
+                "r": 204,
+                "g": 93,
+                "b": 65,
+                "a": 255
+            },
+            "colorHex": "CC5D41",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 297,
+            "name": "province_297",
+            "color": {
+                "r": 224,
+                "g": 185,
+                "b": 141,
+                "a": 255
+            },
+            "colorHex": "E0B98D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 298,
+            "name": "province_298",
+            "color": {
+                "r": 196,
+                "g": 130,
+                "b": 86,
+                "a": 255
+            },
+            "colorHex": "C48256",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 299,
+            "name": "Veluwe Quarter",
+            "color": {
+                "r": 124,
+                "g": 142,
+                "b": 101,
+                "a": 255
+            },
+            "colorHex": "7C8E65",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 300,
+            "name": "province_300",
+            "color": {
+                "r": 198,
+                "g": 165,
+                "b": 97,
+                "a": 255
+            },
+            "colorHex": "C6A561",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 301,
+            "name": "province_301",
+            "color": {
+                "r": 224,
+                "g": 125,
+                "b": 173,
+                "a": 255
+            },
+            "colorHex": "E07DAD",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 302,
+            "name": "province_302",
+            "color": {
+                "r": 142,
+                "g": 85,
+                "b": 120,
+                "a": 255
+            },
+            "colorHex": "8E5578",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 303,
+            "name": "Zutphen",
+            "color": {
+                "r": 229,
+                "g": 130,
+                "b": 105,
+                "a": 255
+            },
+            "colorHex": "E58269",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 304,
+            "name": "province_304",
+            "color": {
+                "r": 226,
+                "g": 165,
+                "b": 95,
+                "a": 255
+            },
+            "colorHex": "E2A55F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 305,
+            "name": "province_305",
+            "color": {
+                "r": 226,
+                "g": 177,
+                "b": 210,
+                "a": 255
+            },
+            "colorHex": "E2B1D2",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 306,
+            "name": "province_306",
+            "color": {
+                "r": 229,
+                "g": 119,
+                "b": 134,
+                "a": 255
+            },
+            "colorHex": "E57786",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 307,
+            "name": "province_307",
+            "color": {
+                "r": 198,
+                "g": 171,
+                "b": 131,
+                "a": 255
+            },
+            "colorHex": "C6AB83",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 308,
+            "name": "province_308",
+            "color": {
+                "r": 198,
+                "g": 112,
+                "b": 91,
+                "a": 255
+            },
+            "colorHex": "C6705B",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 272,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 309,
+            "name": "Overijssel",
+            "color": {
+                "r": 179,
+                "g": 131,
+                "b": 196,
+                "a": 255
+            },
+            "colorHex": "B383C4",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                311,
+                310,
+                312,
+                313
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 310,
+            "name": "province_310",
+            "color": {
+                "r": 196,
+                "g": 161,
+                "b": 193,
+                "a": 255
+            },
+            "colorHex": "C4A1C1",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 309,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 311,
+            "name": "Drenthe",
+            "color": {
+                "r": 219,
+                "g": 140,
+                "b": 153,
+                "a": 255
+            },
+            "colorHex": "DB8C99",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 312,
+            "name": "province_312",
+            "color": {
+                "r": 183,
+                "g": 196,
+                "b": 125,
+                "a": 255
+            },
+            "colorHex": "B7C47D",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 309,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 313,
+            "name": "province_313",
+            "color": {
+                "r": 191,
+                "g": 171,
+                "b": 219,
+                "a": 255
+            },
+            "colorHex": "BFABDB",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 309,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 314,
+            "name": "Frisia",
+            "color": {
+                "r": 161,
+                "g": 188,
+                "b": 196,
+                "a": 255
+            },
+            "colorHex": "A1BCC4",
+            "provinceType": 3,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 315,
+            "name": "province_315",
+            "color": {
+                "r": 239,
+                "g": 177,
+                "b": 207,
+                "a": 255
+            },
+            "colorHex": "EFB1CF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 316,
+            "name": "province_316",
+            "color": {
+                "r": 188,
+                "g": 229,
+                "b": 205,
+                "a": 255
+            },
+            "colorHex": "BCE5CD",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 317,
+            "name": "province_317",
+            "color": {
+                "r": 235,
+                "g": 239,
+                "b": 148,
+                "a": 255
+            },
+            "colorHex": "EBEF94",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 318,
+            "name": "province_318",
+            "color": {
+                "r": 191,
+                "g": 201,
+                "b": 255,
+                "a": 255
+            },
+            "colorHex": "BFC9FF",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 319,
+            "name": "province_319",
+            "color": {
+                "r": 206,
+                "g": 155,
+                "b": 107,
+                "a": 255
+            },
+            "colorHex": "CE9B6B",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 320,
+            "name": "province_320",
+            "color": {
+                "r": 170,
+                "g": 141,
+                "b": 183,
+                "a": 255
+            },
+            "colorHex": "AA8DB7",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 321,
+            "name": "Weißenburg",
+            "color": {
+                "r": 165,
+                "g": 183,
+                "b": 139,
+                "a": 255
+            },
+            "colorHex": "A5B78B",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 322,
+            "name": "Kreichingen",
+            "color": {
+                "r": 112,
+                "g": 53,
+                "b": 68,
+                "a": 255
+            },
+            "colorHex": "703544",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 323,
+            "name": "Landau",
+            "color": {
+                "r": 183,
+                "g": 183,
+                "b": 183,
+                "a": 255
+            },
+            "colorHex": "B7B7B7",
+            "provinceType": 1,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 324,
+            "name": "Sault",
+            "color": {
+                "r": 196,
+                "g": 148,
+                "b": 125,
+                "a": 255
+            },
+            "colorHex": "C4947D",
+            "provinceType": 6,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 325,
+            "name": "Orange",
+            "color": {
+                "r": 196,
+                "g": 135,
+                "b": 189,
+                "a": 255
+            },
+            "colorHex": "C487BD",
+            "provinceType": 15,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 326,
+            "name": "Mondragon",
+            "color": {
+                "r": 196,
+                "g": 127,
+                "b": 151,
+                "a": 255
+            },
+            "colorHex": "C47F97",
+            "provinceType": 15,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 327,
+            "name": "Avignon",
+            "color": {
+                "r": 255,
+                "g": 167,
+                "b": 127,
+                "a": 255
+            },
+            "colorHex": "FFA77F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 328,
+            "name": "province_328",
+            "color": {
+                "r": 249,
+                "g": 236,
+                "b": 219,
+                "a": 58
+            },
+            "colorHex": "F9ECDB",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 329,
+            "name": "province_329",
+            "color": {
+                "r": 179,
+                "g": 188,
+                "b": 152,
+                "a": 255
+            },
+            "colorHex": "B3BC98",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 330,
+            "name": "province_330",
+            "color": {
+                "r": 153,
+                "g": 150,
+                "b": 113,
+                "a": 255
+            },
+            "colorHex": "999671",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 249,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 331,
+            "name": "province_331",
+            "color": {
+                "r": 198,
+                "g": 99,
+                "b": 170,
+                "a": 255
+            },
+            "colorHex": "C663AA",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 332,
+            "name": "province_332",
+            "color": {
+                "r": 165,
+                "g": 62,
+                "b": 136,
+                "a": 255
+            },
+            "colorHex": "A53E88",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 333,
+            "name": "province_333",
+            "color": {
+                "r": 198,
+                "g": 75,
+                "b": 163,
+                "a": 255
+            },
+            "colorHex": "C64BA3",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 334,
+            "name": "province_334",
+            "color": {
+                "r": 162,
+                "g": 102,
+                "b": 173,
+                "a": 255
+            },
+            "colorHex": "A266AD",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 335,
+            "name": "province_335",
+            "color": {
+                "r": 123,
+                "g": 192,
+                "b": 198,
+                "a": 255
+            },
+            "colorHex": "7BC0C6",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 336,
+            "name": "province_336",
+            "color": {
+                "r": 111,
+                "g": 165,
+                "b": 188,
+                "a": 255
+            },
+            "colorHex": "6FA5BC",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 337,
+            "name": "province_337",
+            "color": {
+                "r": 90,
+                "g": 153,
+                "b": 150,
+                "a": 255
+            },
+            "colorHex": "5A9996",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 338,
+            "name": "province_338",
+            "color": {
+                "r": 94,
+                "g": 140,
+                "b": 160,
+                "a": 255
+            },
+            "colorHex": "5E8CA0",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 339,
+            "name": "province_339",
+            "color": {
+                "r": 131,
+                "g": 141,
+                "b": 153,
+                "a": 255
+            },
+            "colorHex": "838D99",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 340,
+            "name": "province_340",
+            "color": {
+                "r": 206,
+                "g": 176,
+                "b": 119,
+                "a": 255
+            },
+            "colorHex": "CEB077",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 341,
+            "name": "province_341",
+            "color": {
+                "r": 234,
+                "g": 200,
+                "b": 136,
+                "a": 255
+            },
+            "colorHex": "EAC888",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 342,
+            "name": "province_342",
+            "color": {
+                "r": 134,
+                "g": 206,
+                "b": 181,
+                "a": 255
+            },
+            "colorHex": "86CEB5",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 343,
+            "name": "province_343",
+            "color": {
+                "r": 115,
+                "g": 155,
+                "b": 115,
+                "a": 255
+            },
+            "colorHex": "739B73",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 175,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 344,
+            "name": "province_344",
+            "color": {
+                "r": 171,
+                "g": 206,
+                "b": 196,
+                "a": 255
+            },
+            "colorHex": "ABCEC4",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [
+                346,
+                348,
+                347,
+                350
+            ],
+            "ownedPixels": []
+        },
+        {
+            "id": 345,
+            "name": "province_345",
+            "color": {
+                "r": 242,
+                "g": 205,
+                "b": 0,
+                "a": 255
+            },
+            "colorHex": "F2CD00",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 346,
+            "name": "province_346",
+            "color": {
+                "r": 127,
+                "g": 206,
+                "b": 111,
+                "a": 255
+            },
+            "colorHex": "7FCE6F",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 344,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 347,
+            "name": "province_347",
+            "color": {
+                "r": 113,
+                "g": 195,
+                "b": 206,
+                "a": 255
+            },
+            "colorHex": "71C3CE",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 344,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 348,
+            "name": "province_348",
+            "color": {
+                "r": 132,
+                "g": 206,
+                "b": 178,
+                "a": 255
+            },
+            "colorHex": "84CEB2",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 344,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 349,
+            "name": "province_349",
+            "color": {
+                "r": 155,
+                "g": 142,
+                "b": 119,
+                "a": 255
+            },
+            "colorHex": "9B8E77",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 182,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 350,
+            "name": "province_350",
+            "color": {
+                "r": 156,
+                "g": 175,
+                "b": 206,
+                "a": 255
+            },
+            "colorHex": "9CAFCE",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 344,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 351,
+            "name": "province_351",
+            "color": {
+                "r": 168,
+                "g": 146,
+                "b": 58,
+                "a": 255
+            },
+            "colorHex": "A8923A",
+            "provinceType": 0,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 352,
+            "name": "province_352",
+            "color": {
+                "r": 255,
+                "g": 168,
+                "b": 153,
+                "a": 255
+            },
+            "colorHex": "FFA899",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 353,
+            "name": "Bar",
+            "color": {
+                "r": 109,
+                "g": 160,
+                "b": 148,
+                "a": 255
+            },
+            "colorHex": "6DA094",
+            "provinceType": 14,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 354,
+            "name": "Bar",
+            "color": {
+                "r": 229,
+                "g": 134,
+                "b": 105,
+                "a": 255
+            },
+            "colorHex": "E58669",
+            "provinceType": 14,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 59,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 355,
+            "name": "province_355",
+            "color": {
+                "r": 255,
+                "g": 157,
+                "b": 124,
+                "a": 255
+            },
+            "colorHex": "FF9D7C",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": -1,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 356,
+            "name": "province_356",
+            "color": {
+                "r": 229,
+                "g": 168,
+                "b": 64,
+                "a": 255
+            },
+            "colorHex": "E5A840",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 357,
+            "name": "province_357",
+            "color": {
+                "r": 226,
+                "g": 161,
+                "b": 104,
+                "a": 255
+            },
+            "colorHex": "E2A168",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 0,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 358,
+            "name": "province_358",
+            "color": {
+                "r": 197,
+                "g": 204,
+                "b": 216,
+                "a": 255
+            },
+            "colorHex": "C5CCD8",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 182,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 359,
+            "name": "Gidenne",
+            "color": {
+                "r": 214,
+                "g": 179,
+                "b": 216,
+                "a": 255
+            },
+            "colorHex": "D6B3D8",
+            "provinceType": 5,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 188,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        },
+        {
+            "id": 360,
+            "name": "Gembes",
+            "color": {
+                "r": 216,
+                "g": 134,
+                "b": 130,
+                "a": 255
+            },
+            "colorHex": "D88682",
+            "provinceType": 2,
+            "x": 0,
+            "y": 0,
+            "population": 0,
+            "ownerProvinceId": 188,
+            "ownedProvinceIds": [],
+            "ownedPixels": []
+        }
+    ]
+}
